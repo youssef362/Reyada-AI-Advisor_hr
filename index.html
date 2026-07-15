@@ -5970,10 +5970,10 @@ div.hero-container { background-color: var(--secondary-50); }</style><meta name=
         <script type="text/javascript">
             !function(n){"use strict";function a(e,t){const n=setInterval(function(){ThreadsWidget&&!ThreadsWidget.isDummy&&(clearInterval(n),ThreadsWidget[e]&&ThreadsWidget[e].apply(void 0,t))},100)}window.ThreadsWidget={},ThreadsWidget.isDummy=!0,["hideInvite","version","commitHash","showChat","hideChat","onHideChat","onScenarios","onLoad","on","reInit"].forEach(t=>{ThreadsWidget[t]=(...e)=>{a(t,e)}});function o(t){t.webchat&&(t.webchat.filename=t.filename),n&&"string"==typeof n&&(t.webchat.currentLocale=n),n&&"object"==typeof n&&(n.locale&&"string"==typeof n.locale&&(t.webchat.currentLocale=n.locale),n.unavailable&&"boolean"==typeof n.unavailable&&(t.webchat.isUnavailableOnStart=n.unavailable));try{sessionStorage.setItem("__threadsWidget",JSON.stringify(t.webchat))}catch(e){window.__threadsWidget=JSON.stringify(t.webchat)}var e;t.filename?((e=document.createElement("script")).type="text/javascript",e.async=!0,e.src=t.filename,(t=document.getElementsByTagName("script")[0])?t.parentNode.insertBefore(e,t):document.body.appendChild(e)):console.error("Invalid bundle")}var settings={
 	"webchat": {
-		"uid": "7affb5d2-c219-4376-8fd3-2ecbcdefdb49",
+		"uid": "a7412c00-db54-47ab-afa7-a94220a4541e",
 		"theme": {
 			"skin": {
-				"name": "adaptive",
+				"name": "mfms",
 				"colorMain": "#11726a",
 				"width": "",
 				"height": ""
@@ -5982,11 +5982,11 @@ div.hero-container { background-color: var(--secondary-50); }</style><meta name=
 				"ChatInput": {
 					"buttonsPlacement": [
 						[],
-						["emoji", "send"]
+						["emoji", "attach", "send"]
 					]
 				},
 				"ChatButton": {
-					"backgroundImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4Ij4KICA8cmVjdCB4PSIxMCIgeT0iMTQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMCIgcng9IjYiIGZpbGw9IiNmZmZmZmYiLz4KICA8bGluZSB4MT0iMjQiIHkxPSIxNCIgeDI9IjI0IiB5Mj0iOCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMjQiIGN5PSI2IiByPSIyLjUiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSIxOC41IiBjeT0iMjQiIHI9IjIuNiIgZmlsbD0iIzExNzI2YSIvPgogIDxjaXJjbGUgY3g9IjI5LjUiIGN5PSIyNCIgcj0iMi42IiBmaWxsPSIjMTE3MjZhIi8+CiAgPHJlY3QgeD0iMTciIHk9IjI5IiB3aWR0aD0iMTQiIGhlaWdodD0iMi40IiByeD0iMS4yIiBmaWxsPSIjMTE3MjZhIi8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjI0IiByPSIyLjIiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjI0IiByPSIyLjIiIGZpbGw9IiNmZmZmZmYiLz4KPC9zdmc+Cg=="
+					"backgroundImage": ""
 				}
 			}
 		},
@@ -6003,15 +6003,15 @@ div.hero-container { background-color: var(--secondary-50); }</style><meta name=
 		},
 		"package": "Reyada",
 		"clientId": "clientId",
-		"appMarker": "Reyada1",
+		"appMarker": "Reyada2",
 		"datastore": "https://chatme.edna.ru/files",
 		"websocket": "wss://chatme.edna.ru/socket",
 		"clientData": "clientData",
 		"hideWelcome": false,
 		"welcomeForm": {
-			"name": { "visible": false, "required": false },
-			"email": { "visible": false, "required": false },
-			"phone": { "visible": false, "required": false }
+			"name": { "visible": true, "required": false },
+			"email": { "visible": true, "required": false },
+			"phone": { "visible": true, "required": false }
 		},
 		"pushNotification": {
 			"enable": false
@@ -6023,9 +6023,7 @@ div.hero-container { background-color: var(--secondary-50); }</style><meta name=
 					"pre": { "text": {}, "notice": {} },
 					"post": { "text": {}, "notice": {} }
 				},
-				"sendWelcome": {
-					"en": "Welcome! I am Jassim, your SME advisor for doing business in Qatar. Where are you in your journey \u2014 a new idea, an existing business, or something else?"
-				}
+				"sendWelcome": {}
 			}
 		}
 	},
